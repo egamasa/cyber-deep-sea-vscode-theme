@@ -18,6 +18,9 @@
     "activityBar.foreground": "#66f0ffaa",
     "activityBar.inactiveForeground": "#7c9cd850",
     "activityBar.border": "#1a3d3520",
+    "activityBarTop.background": "#0f1c24",
+    "activityBarTop.foreground": "#66f0ffaa",
+    "activityBarTop.inactiveForeground": "#7c9cd850",
     "activityBarBadge.background": "#48d8a0",
     "activityBarBadge.foreground": "#0a1218",
 
