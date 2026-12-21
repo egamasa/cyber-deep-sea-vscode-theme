@@ -22,18 +22,18 @@ A dark color theme for Visual Studio Code inspired by the deep sea and cyber aes
 
 ## Color Palette
 
-| Role | Hex |
-|---|---|
-| Background | `#0a1218` |
-| UI Text | `#a0bcc0` |
-| Code Text | `#b0ccd0` |
+| Role         | Hex       |
+| ------------ | --------- |
+| Background   | `#0a1218` |
+| UI Text      | `#a0bcc0` |
+| Code Text    | `#b0ccd0` |
 | Accent Green | `#48d8a0` |
-| Accent Cyan | `#78c8e8` |
-| Keywords | `#d87878` |
-| Strings | `#7cc098` |
-| Classes | `#7c9cd8` |
-| Methods | `#c488d8` |
-| Parameters | `#d8a878` |
+| Accent Cyan  | `#78c8e8` |
+| Keywords     | `#d87878` |
+| Strings      | `#7cc098` |
+| Classes      | `#7c9cd8` |
+| Methods      | `#c488d8` |
+| Parameters   | `#d8a878` |
 
 ## Installation
 
@@ -59,6 +59,18 @@ Search for **Cyber Deep Sea** in the Extensions view (`Ctrl+Shift+X`).
 Press `F5` to launch the Extension Development Host and preview the theme.
 
 See `THEME_DESIGN.md` for detailed design guidelines and color specifications.
+
+## Release
+
+Pushing a tag triggers GitHub Actions (`.github/workflows/release.yml`), which publishes to the Visual Studio Marketplace and Open VSX, then creates a GitHub Release.
+Authentication uses Trusted Publishing (OIDC), so no PATs or secrets are required.
+
+```bash
+# 1. Bump "version" in package.json and commit
+# 2. Create a tag with the same version and push it
+git tag v0.0.1
+git push origin main --tags
+```
 
 ## License
 
