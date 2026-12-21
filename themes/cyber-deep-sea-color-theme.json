@@ -301,12 +301,12 @@
     "walkThrough.embeddedEditorBackground": "#0b1319",
 
     // ── Diff Editor ──
-    "diffEditor.insertedTextBackground": "#48d8a030",
-    "diffEditor.removedTextBackground": "#d8787835",
+    "diffEditor.insertedTextBackground": "#48d8a060",
+    "diffEditor.removedTextBackground": "#d8787868",
     "diffEditor.insertedLineBackground": "#48d8a00c",
     "diffEditor.removedLineBackground": "#d878780c",
-    "diffEditor.insertedTextBorder": "#48d8a040",
-    "diffEditor.removedTextBorder": "#d8787848",
+    "diffEditor.insertedTextBorder": "#48d8a0a0",
+    "diffEditor.removedTextBorder": "#d87878a8",
     "diffEditor.diagonalFill": "#1e4a4040",
     "diffEditorGutter.insertedLineBackground": "#48d8a025",
     "diffEditorGutter.removedLineBackground": "#d8787825",
