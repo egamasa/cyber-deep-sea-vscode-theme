@@ -6,7 +6,7 @@
     // ── Foreground / Base ──
     "foreground": "#a0bcc0",
     "descriptionForeground": "#7c9cd8",
-    "disabledForeground": "#7c9cd850",
+    "disabledForeground": "#7c9cd8c8",
     "errorForeground": "#d87878",
     "focusBorder": "#78c8e880",
     "icon.foreground": "#66f0ffaa",
@@ -16,7 +16,7 @@
     // ── Activity Bar ──
     "activityBar.background": "#0f1c24",
     "activityBar.foreground": "#66f0ffaa",
-    "activityBar.inactiveForeground": "#7c9cd850",
+    "activityBar.inactiveForeground": "#7c9cd8d0",
     "activityBar.border": "#1a3d3520",
     "activityBarTop.background": "#0f1c24",
     "activityBarTop.foreground": "#66f0ffaa",
@@ -29,7 +29,7 @@
     "badge.foreground": "#0a1218",
 
     // ── Breadcrumb ──
-    "breadcrumb.foreground": "#7c9cd8a0",
+    "breadcrumb.foreground": "#7c9cd8c8",
     "breadcrumb.focusForeground": "#a0bcc0",
     "breadcrumb.activeSelectionForeground": "#78c8e8",
     "breadcrumbPicker.background": "#0c1519",
@@ -93,7 +93,7 @@
     "editorGutter.deletedBackground": "#d8787880",
 
     // ── Editor Line Number ──
-    "editorLineNumber.foreground": "#7c9cd860",
+    "editorLineNumber.foreground": "#7c9cd8c8",
     "editorLineNumber.activeForeground": "#b0ccd0",
 
     // ── Editor Overview Ruler ──
@@ -140,16 +140,16 @@
     "gitDecoration.deletedResourceForeground": "#d87878",
     "gitDecoration.renamedResourceForeground": "#8cc8c4",
     "gitDecoration.untrackedResourceForeground": "#7cc098",
-    "gitDecoration.ignoredResourceForeground": "#7c9cd880",
+    "gitDecoration.ignoredResourceForeground": "#7c9cd8ca",
     "gitDecoration.conflictingResourceForeground": "#d8a060",
     "gitDecoration.stageModifiedResourceForeground": "#78c8e8c0",
-    "gitDecoration.stageDeletedResourceForeground": "#d87878c0",
+    "gitDecoration.stageDeletedResourceForeground": "#d87878d7",
 
     // ── Input ──
     "input.background": "#0a1218",
     "input.foreground": "#a0bcc0",
     "input.border": "#48d8a060",
-    "input.placeholderForeground": "#7c9cd860",
+    "input.placeholderForeground": "#7c9cd8c8",
     "inputOption.activeBorder": "#0cf38880",
     "inputOption.activeBackground": "#0cf38820",
     "inputOption.activeForeground": "#a0bcc0",
@@ -202,7 +202,7 @@
     "panel.border": "#1e4a4030",
     "panelTitle.activeBorder": "#48d8a0",
     "panelTitle.activeForeground": "#a0bcc0",
-    "panelTitle.inactiveForeground": "#7c9cd880",
+    "panelTitle.inactiveForeground": "#7c9cd8ca",
 
     // ── Peek View ──
     "peekView.border": "#4a7a6e",
@@ -258,13 +258,13 @@
     "tab.activeBackground": "#0e1a20",
     "tab.activeForeground": "#a0bcc0",
     "tab.inactiveBackground": "#0c1519",
-    "tab.inactiveForeground": "#7c9cd880",
+    "tab.inactiveForeground": "#7c9cd8c8",
     "tab.border": "#00000000",
     "tab.activeBorder": "#48d8a0",
     "tab.activeBorderTop": "#00000000",
     "tab.hoverBackground": "#0f1c24",
     "tab.unfocusedActiveBackground": "#0c1519",
-    "tab.unfocusedActiveForeground": "#a0bcc0a0",
+    "tab.unfocusedActiveForeground": "#a0bcc0a8",
 
     // ── Terminal ──
     "terminal.background": "#0a1218",
@@ -292,7 +292,7 @@
     "titleBar.activeBackground": "#111f1c",
     "titleBar.activeForeground": "#a0bcc0c0",
     "titleBar.inactiveBackground": "#0c1519",
-    "titleBar.inactiveForeground": "#7c9cd860",
+    "titleBar.inactiveForeground": "#7c9cd8ca",
     "titleBar.border": "#4b82e925",
 
     // ── Welcome Page ──
