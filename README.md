@@ -13,7 +13,7 @@ A dark color theme for Visual Studio Code inspired by the deep sea and cyber aes
 
 ## Features
 
-- 🎨 252 color definitions covering the entire UI
+- 🎨 274 color definitions covering the entire UI
 - 👁️ All colors meet WCAG AA contrast ratio (4.5:1+)
 - 🧊 Muted cyan-gray text inspired by deep ocean tones
 - 💎 Low-saturation token colors (≤55%) for reduced eye strain
