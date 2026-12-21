@@ -298,14 +298,21 @@
     "walkThrough.embeddedEditorBackground": "#0b1319",
 
     // ── Diff Editor ──
-    "diffEditor.insertedTextBackground": "#0cf38815",
-    "diffEditor.removedTextBackground": "#d8787815",
-    "diffEditor.insertedLineBackground": "#0cf38810",
-    "diffEditor.removedLineBackground": "#d8787810",
+    "diffEditor.insertedTextBackground": "#48d8a030",
+    "diffEditor.removedTextBackground": "#d8787835",
+    "diffEditor.insertedLineBackground": "#48d8a00c",
+    "diffEditor.removedLineBackground": "#d878780c",
+    "diffEditor.insertedTextBorder": "#48d8a040",
+    "diffEditor.removedTextBorder": "#d8787848",
+    "diffEditor.diagonalFill": "#1e4a4040",
+    "diffEditorGutter.insertedLineBackground": "#48d8a025",
+    "diffEditorGutter.removedLineBackground": "#d8787825",
+    "diffEditorOverview.insertedForeground": "#48d8a080",
+    "diffEditorOverview.removedForeground": "#d8787880",
 
     // ── Merge Conflict ──
-    "merge.currentHeaderBackground": "#0cf38830",
-    "merge.currentContentBackground": "#0cf38815",
+    "merge.currentHeaderBackground": "#48d8a030",
+    "merge.currentContentBackground": "#48d8a015",
     "merge.incomingHeaderBackground": "#66f0ff30",
     "merge.incomingContentBackground": "#66f0ff15",
 
